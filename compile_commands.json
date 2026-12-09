@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/kali/cw03/build",
+  "command": "/usr/bin/gcc   -g -o CMakeFiles/mylab.out.dir/lab_6925833D.c.o -c /home/kali/cw03/src/lab_6925833D.c",
+  "file": "/home/kali/cw03/src/lab_6925833D.c",
+  "output": "CMakeFiles/mylab.out.dir/lab_6925833D.c.o"
+}
+]

@@ -1,0 +1,1 @@
+/usr/bin/gcc -g -Wl,--dependency-file=CMakeFiles/mylab.out.dir/link.d CMakeFiles/mylab.out.dir/lab_6925833D.c.o -o mylab.out
